@@ -1,6 +1,7 @@
 {
   "type": "module",
   "scripts": {
+    "setup": "bash ./setup.sh",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "test:scoring": "node scripts/scoring-cases.mjs",

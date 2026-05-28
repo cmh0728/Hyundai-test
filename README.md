@@ -12,6 +12,42 @@ React, Vite, TypeScript, Tailwind CSS로 만든 인성검사 연습 도구입니
 
 Node.js와 npm이 설치되어 있으면 바로 실행할 수 있습니다.
 
+처음 실행하는 사람은 아래 명령 하나로 Node.js 버전 확인, 의존성 설치, 개발 서버 실행까지 진행할 수 있습니다.
+
+```bash
+npm run setup
+```
+
+또는 스크립트를 직접 실행할 수 있습니다.
+
+```bash
+bash setup.sh
+```
+
+기본 실행 주소는 `http://127.0.0.1:5173/`입니다.
+
+### 환경설정 파일
+
+`setup.sh`에서 실행 환경을 한 곳에서 조정할 수 있습니다.
+
+```bash
+# 포트 변경
+APP_PORT=3000 npm run setup
+
+# 접속 호스트 변경
+APP_HOST=0.0.0.0 npm run setup
+
+# 채점 검증까지 실행
+RUN_SCORING_TEST=true npm run setup
+
+# 의존성 설치만 하고 서버는 나중에 시작
+START_DEV_SERVER=false npm run setup
+```
+
+사용 가능한 설정값은 `bash setup.sh --help`로 확인할 수 있습니다.
+
+수동으로 설치만 하려면 아래 명령을 실행합니다.
+
 ```bash
 npm install
 ```
